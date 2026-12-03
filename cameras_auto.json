@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T09:25:09.261984+00:00",
+ "updated": "2026-12-03T09:36:04.904476+00:00",
  "cameras": [
   {
    "id": "CCTV-12-0150-001-001",
@@ -153,6 +153,15 @@
    "lat": 24.9941282,
    "lon": 121.488884,
    "url": "https://cctv-ss08.thb.gov.tw:443/T64-25K+000/snapshot"
+  },
+  {
+   "id": "CCTV-12-0650-002-003",
+   "road": "中環路三段",
+   "kind": "省道",
+   "name": "中環路三段 2K+050 新莊一入口到新莊二出口(S)",
+   "lat": 25.04881,
+   "lon": 121.4421,
+   "url": "https://cctv-ss03.thb.gov.tw:443/T65-2K+050/snapshot"
   },
   {
    "id": "CCTV-12-0650-003-001",
@@ -695,15 +704,6 @@
    "url": "https://cctv-ss06.thb.gov.tw:443/T18-39K+400/snapshot"
   },
   {
-   "id": "CCTV-56-0180-034-002",
-   "road": "台18線",
-   "kind": "省道",
-   "name": "台18線 34K+650 觸口明隧道東邊100公尺",
-   "lat": 23.43827,
-   "lon": 120.60757,
-   "url": "https://cctv-ss06.thb.gov.tw:443/T18-34K+650/snapshot"
-  },
-  {
    "id": "CCTV-56-0180-034-001",
    "road": "台18線",
    "kind": "省道",
@@ -711,6 +711,15 @@
    "lat": 23.43827,
    "lon": 120.60715,
    "url": "https://cctv-ss06.thb.gov.tw:443/T18-34K+300/snapshot"
+  },
+  {
+   "id": "CCTV-56-0180-034-002",
+   "road": "台18線",
+   "kind": "省道",
+   "name": "台18線 34K+650 觸口明隧道東邊100公尺",
+   "lat": 23.43827,
+   "lon": 120.60757,
+   "url": "https://cctv-ss06.thb.gov.tw:443/T18-34K+650/snapshot"
   },
   {
    "id": "CCTV-56-0180-056-001",
@@ -2045,15 +2054,6 @@
    "url": "https://cctv-ss05.thb.gov.tw:443/T25-18K+175/snapshot"
   },
   {
-   "id": "CCTV-38-0250-008-001",
-   "road": "台25線",
-   "kind": "省道",
-   "name": "台25線 8K+000 台25線8K+000",
-   "lat": 22.5873069,
-   "lon": 120.4045558,
-   "url": "https://cctv-ss05.thb.gov.tw:443/T25-8K+000/snapshot"
-  },
-  {
    "id": "CCTV-38-0250-007-001",
    "road": "台25線",
    "kind": "省道",
@@ -2106,6 +2106,15 @@
    "lat": 22.96364,
    "lon": 120.642563,
    "url": "https://cctv-ss05.thb.gov.tw:443/T27A-5K+620/snapshot"
+  },
+  {
+   "id": "CCTV-34-027A-001-001",
+   "road": "台27甲線",
+   "kind": "省道",
+   "name": "台27甲線 1K+300 台27甲線1K+300",
+   "lat": 22.9962838,
+   "lon": 120.6408504,
+   "url": "https://cctv-ss06.thb.gov.tw:443/T27A-1K+300/snapshot"
   },
   {
    "id": "CCTV-38-0270-079-001",
@@ -2385,6 +2394,15 @@
    "lat": 22.756326,
    "lon": 120.447613,
    "url": "https://cctv-ss05.thb.gov.tw:443/T29-81K+050/snapshot"
+  },
+  {
+   "id": "CCTV-31-0220-016-001",
+   "road": "台29線",
+   "kind": "省道",
+   "name": "台29線 16K+000 台22線16K+000",
+   "lat": 22.7712999,
+   "lon": 120.4493302,
+   "url": "https://cctv-ss05.thb.gov.tw:443/T22-16K+000/snapshot"
   },
   {
    "id": "CCTV-31-0290-067-001",
@@ -3341,15 +3359,6 @@
    "url": "https://cctv-ss08.thb.gov.tw:443/T64-8K+220/snapshot"
   },
   {
-   "id": "CCTV-12-0650-009-002",
-   "road": "台65線",
-   "kind": "省道",
-   "name": "台65線 9K+600 土城一入口到板橋二出口(N)",
-   "lat": 24.98702,
-   "lon": 121.4403,
-   "url": "https://cctv-ss03.thb.gov.tw:443/T65-9K+600/snapshot"
-  },
-  {
    "id": "CCTV-12-0650-008-007",
    "road": "台65線",
    "kind": "省道",
@@ -3917,15 +3926,6 @@
    "url": "https://cctv-ss08.thb.gov.tw:443/T86-4K+710/snapshot"
   },
   {
-   "id": "CCTV-54-0860-002-002",
-   "road": "台86線",
-   "kind": "省道",
-   "name": "台86線 2K+500 台86線2K+500E",
-   "lat": 22.931696,
-   "lon": 120.199931,
-   "url": "https://cctv-ss08.thb.gov.tw:443/T86-2K+500-1/snapshot"
-  },
-  {
    "id": "CCTV-54-0860-002-003",
    "road": "台86線",
    "kind": "省道",
@@ -3933,6 +3933,15 @@
    "lat": 22.931696,
    "lon": 120.199931,
    "url": "https://cctv-ss08.thb.gov.tw:443/T86-2K+500-2/snapshot"
+  },
+  {
+   "id": "CCTV-54-0860-002-002",
+   "road": "台86線",
+   "kind": "省道",
+   "name": "台86線 2K+500 台86線2K+500E",
+   "lat": 22.931696,
+   "lon": 120.199931,
+   "url": "https://cctv-ss08.thb.gov.tw:443/T86-2K+500-1/snapshot"
   },
   {
    "id": "CCTV-54-0860-011-001",
@@ -4628,6 +4637,15 @@
    "url": "https://cctv-ss03.thb.gov.tw:443/T9-11K+650/snapshot"
   },
   {
+   "id": "CCTV-11-0090-014-001",
+   "road": "台9線",
+   "kind": "省道",
+   "name": "台9線 14K+200 新店區北宜路二段國史館(S)",
+   "lat": 24.95409,
+   "lon": 121.5663,
+   "url": "https://cctv-ss03.thb.gov.tw:443/T9-14K+200/snapshot"
+  },
+  {
    "id": "CCTV-11-0090-023-002",
    "road": "台9線",
    "kind": "省道",
@@ -4815,15 +4833,6 @@
    "lat": 23.735598,
    "lon": 120.470363,
    "url": "https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=417"
-  },
-  {
-   "id": "CCTV-N1-S-235.700-L-WE-1-虎尾交流道穿越道",
-   "road": "國道1號",
-   "kind": "國道",
-   "name": "國道1號 235K+700",
-   "lat": 23.735754,
-   "lon": 120.470229,
-   "url": "https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=400"
   },
   {
    "id": "CCTV-N1-N-234.500-M",
@@ -9099,15 +9108,6 @@
    "lat": 23.7743029,
    "lon": 120.6531509,
    "url": "https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=1113"
-  },
-  {
-   "id": "CCTV-N3-S-251.566-M",
-   "road": "國道3號",
-   "kind": "國道",
-   "name": "國道3號 251K+566",
-   "lat": 23.774342,
-   "lon": 120.645086,
-   "url": "https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=19"
   },
   {
    "id": "CCTV-N3-N-249.953-M",
@@ -13727,15 +13727,6 @@
    "url": "https://cctv-ss07.thb.gov.tw:443/T65-8K+100/snapshot"
   },
   {
-   "id": "CCTV-12-0650-008-006",
-   "road": "板城路",
-   "kind": "省道",
-   "name": "板城路 8K+400 8K+400上匝道",
-   "lat": 24.99575,
-   "lon": 121.44695,
-   "url": "https://cctv-ss07.thb.gov.tw:443/T65-8K+400/snapshot"
-  },
-  {
    "id": "CCTV-12-0650-008-005",
    "road": "板城路",
    "kind": "省道",
@@ -13743,6 +13734,15 @@
    "lat": 24.99575,
    "lon": 121.44695,
    "url": "https://cctv-ss07.thb.gov.tw:443/T65-8K+300/snapshot"
+  },
+  {
+   "id": "CCTV-12-0650-008-006",
+   "road": "板城路",
+   "kind": "省道",
+   "name": "板城路 8K+400 8K+400上匝道",
+   "lat": 24.99575,
+   "lon": 121.44695,
+   "url": "https://cctv-ss07.thb.gov.tw:443/T65-8K+400/snapshot"
   },
   {
    "id": "CCTV-12-0650-007-002",
@@ -13887,6 +13887,15 @@
    "lat": 22.534418,
    "lon": 120.9687454,
    "url": "https://cctv-ss05.thb.gov.tw:443/T9-397K+250-2/snapshot"
+  },
+  {
+   "id": "CCTV-38-0250-008-001",
+   "road": "鳳林二路",
+   "kind": "省道",
+   "name": "鳳林二路 8K+000 台25線8K+000",
+   "lat": 22.5876,
+   "lon": 120.40463,
+   "url": "https://cctv-ss05.thb.gov.tw:443/T25-8K+000/snapshot"
   }
  ]
 }
