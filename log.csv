@@ -14935,3 +14935,11 @@ Error opening input files: End of file"
 2026-12-09 08:59:10,國道3號·基隆市,國道3號 4K+110（編號 CCTV-N3-S-4.110-M-1）,基隆市七堵區 國三S004K,0.0,2026-12-09T08:50:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：[in#0 @ 0x556a47496dc0] Error opening input: End of file
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=30410.
 Error opening input files: End of file"
+2026-12-09 09:09:51,台北中山,汐五高架 22.7K（北向）,臺北市中山區 建國,0.9,2026-12-09T09:00:00+08:00,10,0.0,0.0,no,False,0.9,路面乾燥且無反光，天空明亮，無降雨跡象。,gemini-3.5-flash-lite,,OK
+2026-12-09 09:09:51,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-09T09:00:00+08:00,10,0.0,0.0,no,False,0.9,路面乾燥且無反光，天空明亮，無雨絲或水花跡象。,gemini-3.5-flash-lite,,OK
+2026-12-09 09:09:51,國道1號·基隆市,國道1號 1K+000,基隆市安樂區 國一S001K,0.0,2026-12-09T09:00:00+08:00,10,0.5,2.0,yes,True,0.95,路面明顯濕潤反光，且遠方山景霧氣重，顯示正在下雨。,gemini-3.5-flash-lite,frames/20261209-0909_2.jpg,OK
+2026-12-09 09:09:51,國道1號·基隆市,國道1號 0K+700,基隆市安樂區 國一S001K,0.3,2026-12-09T09:00:00+08:00,10,0.5,2.0,yes,True,0.95,路面明顯濕潤反光且視線模糊，判斷為下雨天。,gemini-3.5-flash-lite,frames/20261209-0909_3.jpg,OK
+2026-12-09 09:09:51,國道3號·基隆市,國道3號 0K+000,基隆市中山區 國三N002K,0.9,2026-12-09T09:00:00+08:00,10,0.5,5.5,,,,,,,"ffmpeg 失敗：[in#0 @ 0x55dfde6d0dc0] Error opening input: End of file
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=30000.
+Error opening input files: End of file"
+2026-12-09 09:09:51,國道3號·基隆市,國道3號 0K+180,基隆市中山區 國三N002K,1.0,2026-12-09T09:00:00+08:00,10,0.5,5.5,yes,True,0.95,路面明顯濕潤反光且能見度較低，判斷正在下雨。,gemini-3.5-flash-lite,frames/20261209-0909_5.jpg,OK
