@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:09:38.752241+08:00",
+ "updated": "2026-12-09T12:19:57.172448+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,25 +11,13 @@
   }
  },
  "areas": {
-  "台北中山": {
-   "county": "臺北市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "關渡": {
-   "county": "臺北市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "臺北市": {
-   "county": "臺北市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
   "國道3號·基隆市": {
+   "county": "基隆市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·基隆市": {
    "county": "基隆市",
    "radius": 20,
    "warnings": [],
