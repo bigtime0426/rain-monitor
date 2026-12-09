@@ -14943,3 +14943,5 @@ Error opening input files: End of file"
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=30000.
 Error opening input files: End of file"
 2026-12-09 09:09:51,國道3號·基隆市,國道3號 0K+180,基隆市中山區 國三N002K,1.0,2026-12-09T09:00:00+08:00,10,0.5,5.5,yes,True,0.95,路面明顯濕潤反光且能見度較低，判斷正在下雨。,gemini-3.5-flash-lite,frames/20261209-0909_5.jpg,OK
+2026-12-09 09:19:26,國道3號·基隆市,國道3號 0K+000,基隆市中山區 國三N002K,0.9,2026-12-09T09:10:00+08:00,9,1.0,5.0,yes,True,0.9,路面明顯濕潤反光且有水痕，判定為雨天。,gemini-3.5-flash-lite,frames/20261209-0919_0.jpg,OK
+2026-12-09 09:19:26,國道3號·基隆市,國道3號 0K+180,基隆市中山區 國三N002K,1.0,2026-12-09T09:10:00+08:00,9,1.0,5.0,yes,True,0.95,路面明顯濕潤反光且車輛行駛帶有水花，判定為下雨天。,gemini-3.5-flash-lite,frames/20261209-0919_1.jpg,OK
