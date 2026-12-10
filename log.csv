@@ -18151,3 +18151,15 @@ Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=190.
 Error opening input files: Connection t"
 2026-12-10 23:59:09,國道1號·苗栗縣,國道1號 145K+746,苗栗縣銅鑼鄉 國一S144K,1.1,2026-12-10T23:50:00+08:00,9,0.5,0.5,no,False,0.9,路面乾燥且無明顯反光，路燈無光暈雨絲，判定未下雨。,gemini-3.5-flash-lite,frames/20261210-2359_8.jpg,OK
 2026-12-10 23:59:09,國道1號·苗栗縣,國道1號 131K+010,苗栗縣公館鄉 公館,1.2,2026-12-10T23:50:00+08:00,9,0.5,1.0,unclear,False,0.0,畫面顯示影像載入中，無法判斷天氣與路面狀況。,gemini-3.5-flash-lite,frames/20261210-2359_9.jpg,OK
+2026-12-11 00:10:58,台北中山,汐五高架 22.7K（北向）,臺北市中山區 建國,0.9,2026-12-11T00:00:00+08:00,11,0.0,0.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x563e257b5dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
+Error opening input files: Connection "
+2026-12-11 00:10:58,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-11T00:00:00+08:00,11,0.0,0.0,,,,,,,"ffmpeg 失敗：28540] IO error: End of file
+[in#0 @ 0x5562a4d66dc0] Error opening input: End of file
+Error opening input file https://cctv-ss07.thb.gov.tw/T15-0K+500/snapshot.
+Error opening input files: En"
+2026-12-11 00:10:58,臺北市,國道5號 0K+185,臺北市南港區 舊莊里,0.1,2026-12-11T00:00:00+08:00,11,0.5,1.0,yes,True,0.9,路面明顯濕潤並強烈反光，且有作業車輛正在進行相關維護。,gemini-3.5-flash-lite,frames/20261211-0010_2.jpg,OK
+2026-12-11 00:10:58,臺北市,國道5號 0K+184,臺北市南港區 舊莊里,0.1,2026-12-11T00:00:00+08:00,11,0.5,1.0,no,False,0.9,路面乾燥且無反光，燈光清晰，未見下雨跡象。,gemini-3.5-flash-lite,frames/20261211-0010_3.jpg,OK
+2026-12-11 00:10:58,國道1號·苗栗縣,國道1號 132K+750（編號 CCTV-N1-S-132.750-M）,苗栗縣公館鄉 國一S132K,0.0,2026-12-11T00:00:00+08:00,11,0.5,1.0,unclear,False,0.0,畫面顯示影像載入中，無法判斷天氣與路面狀況。,gemini-3.5-flash-lite,frames/20261211-0010_4.jpg,OK
+2026-12-11 00:10:58,國道1號·苗栗縣,國道1號 132K+750（編號 CCTV-N1-N-132-I-EN-1-北上入口）,苗栗縣公館鄉 國一S132K,0.1,2026-12-11T00:00:00+08:00,11,0.5,1.0,yes,True,0.9,路面明顯濕潤且有強烈反光，且鏡頭上有明顯水滴。,gemini-3.5-flash-lite,frames/20261211-0010_5.jpg,OK
