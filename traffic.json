@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:40:57.106429+08:00",
+ "updated": "2026-12-11T06:49:07.482786+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,6 +11,24 @@
   }
  },
  "areas": {
+  "台北中山": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "關渡": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "臺北市": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
   "國道1號·苗栗縣": {
    "county": "苗栗縣",
    "radius": 20,
@@ -21,6 +39,20 @@
    "county": "臺中市",
    "radius": 20,
    "warnings": [],
+   "roads": []
+  },
+  "國道3號·苗栗縣": {
+   "county": "苗栗縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·新北市（無鏡頭）": {
+   "county": "新北市",
+   "radius": 20,
+   "warnings": [
+    "大雨特報"
+   ],
    "roads": []
   }
  },
