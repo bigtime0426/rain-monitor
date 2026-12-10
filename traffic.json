@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:09:04.156388+08:00",
+ "updated": "2026-12-10T12:18:58.892100+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,13 +11,7 @@
   }
  },
  "areas": {
-  "台北中山": {
-   "county": "臺北市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "關渡": {
+  "臺北市": {
    "county": "臺北市",
    "radius": 20,
    "warnings": [],
@@ -29,28 +23,14 @@
    "warnings": [],
    "roads": []
   },
+  "國道3號·桃園市": {
+   "county": "桃園市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
   "國道3號·彰化縣": {
    "county": "彰化縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·臺中市": {
-   "county": "臺中市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·基隆市": {
-   "county": "基隆市",
-   "radius": 20,
-   "warnings": [
-    "大雨特報"
-   ],
-   "roads": []
-  },
-  "國道1號·新竹縣": {
-   "county": "新竹縣",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -63,14 +43,8 @@
    ],
    "roads": []
   },
-  "國道1號·新竹市": {
-   "county": "新竹市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·桃園市": {
-   "county": "桃園市",
+  "國道1號·臺中市": {
+   "county": "臺中市",
    "radius": 20,
    "warnings": [],
    "roads": []
