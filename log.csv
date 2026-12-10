@@ -17504,3 +17504,11 @@ Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=9019
 Error opening input files: Connection "
 2026-12-10 14:29:05,國道1號·臺中市,國道1號 177K+550,臺中市西屯區 西屯,0.8,2026-12-10T14:20:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
 2026-12-10 14:29:05,國道1號·臺中市,國道1號 178K+400,臺中市西屯區 西屯,0.9,2026-12-10T14:20:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
+2026-12-10 14:39:02,國道1號·基隆市,國道1號 3K+180,基隆市七堵區 七堵,0.8,2026-12-10T14:30:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x563693c75dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=10310.
+Error opening input files: Connection "
+2026-12-10 14:39:02,國道1號·基隆市,國道1號 2K+640,基隆市七堵區 七堵,1.0,2026-12-10T14:30:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x5636b4163dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=10261.
+Error opening input files: Connection "
