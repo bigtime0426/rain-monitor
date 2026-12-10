@@ -16630,3 +16630,55 @@ Error opening input files: Connection "
 [in#0 @ 0x55da7fa03dc0] Error opening input: Connection timed out
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12120.
 Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道1號 16K+830,臺北市南港區 玉成,1.6,2026-12-10T11:10:00+08:00,9,2.0,5.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x56056dfcbdc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=11680.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道1號汐止五股高架道路 17K+600,臺北市南港區 玉成,1.6,2026-12-10T11:10:00+08:00,9,2.0,5.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55cfee514dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=11760.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道3號 16K+090,臺北市南港區 國三N016K,0.1,2026-12-10T11:10:00+08:00,9,1.5,4.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55d84b693dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=31600.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道5號 0K+000,臺北市南港區 國三N016K,0.1,2026-12-10T11:10:00+08:00,9,1.5,4.5,,,,,,,Gemini HTTP 429 
+2026-12-10 11:19:06,臺北市,國道5號 0K+185,臺北市南港區 舊莊里,0.1,2026-12-10T11:10:00+08:00,9,1.5,4.0,,,,,,,Gemini HTTP 429 
+2026-12-10 11:19:06,臺北市,國道5號 0K+184,臺北市南港區 舊莊里,0.1,2026-12-10T11:10:00+08:00,9,1.5,4.0,,,,,,,Gemini HTTP 429 
+2026-12-10 11:19:06,臺北市,國道5號 0K+010,臺北市南港區 國三N016K,0.2,2026-12-10T11:10:00+08:00,9,1.5,4.5,,,,,,,Gemini HTTP 429 
+2026-12-10 11:19:06,臺北市,國道3號 15K+900,臺北市南港區 國三N016K,0.2,2026-12-10T11:10:00+08:00,9,1.5,4.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x561024152dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=31590.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道3甲 0K+594,臺北市大安區 福州山,0.3,2026-12-10T11:10:00+08:00,9,1.5,5.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55852a586dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=91050.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道3甲 0K+780,臺北市大安區 福州山,0.4,2026-12-10T11:10:00+08:00,9,1.5,5.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x560383cb4dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=90070.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道1號汐止五股高架道路 24K+900,臺北市中山區 劍潭山,1.4,2026-12-10T11:10:00+08:00,9,1.5,5.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x5612cc3f9dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12490.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道1號汐止五股高架道路 25K+060,臺北市中山區 劍潭山,1.5,2026-12-10T11:10:00+08:00,9,1.5,5.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55dfde296dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12500.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道1號 21K+230,臺北市中山區 劍南路,1.9,2026-12-10T11:10:00+08:00,9,1.5,4.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55b206d10dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12120.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道1號汐止五股高架道路 20K+900,臺北市中山區 劍南路,1.9,2026-12-10T11:10:00+08:00,9,1.5,4.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x564b80011dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12090.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道3號 16K+490,臺北市南港區 國三S016K,0.0,2026-12-10T11:10:00+08:00,9,1.0,4.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55f517f63dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=31640.
+Error opening input files: Connection "
+2026-12-10 11:19:06,臺北市,國道3號 16K+350,臺北市南港區 國三S016K,0.2,2026-12-10T11:10:00+08:00,9,1.0,4.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x555889076dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=31630.
+Error opening input files: Connection "
