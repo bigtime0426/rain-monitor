@@ -17673,3 +17673,45 @@ Error opening input files: Connection "
 [in#0 @ 0x5614aedcedc0] Error opening input: Connection timed out
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=10261.
 Error opening input files: Connection "
+2026-12-10 15:39:29,臺北市,國道3號 16K+090,臺北市南港區 國三N016K,0.1,2026-12-10T15:30:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55b10ee09dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=31600.
+Error opening input files: Connection "
+2026-12-10 15:39:29,臺北市,國道5號 0K+000,臺北市南港區 國三N016K,0.1,2026-12-10T15:30:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
+2026-12-10 15:39:29,臺北市,國道5號 0K+010,臺北市南港區 國三N016K,0.2,2026-12-10T15:30:00+08:00,9,0.5,0.5,yes,True,0.95,路面明顯濕潤反光且遠處山景霧氣重，判斷正在下雨。,gemini-3.5-flash-lite,frames/20261210-1539_2.jpg,OK
+2026-12-10 15:39:29,臺北市,國道3號 15K+900,臺北市南港區 國三N016K,0.2,2026-12-10T15:30:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x564b07e25dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=31590.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道3號·基隆市,國道3號 4K+110（編號 CCTV-N3-S-4.110-M-2-七堵地磅站-指示牌）,基隆市七堵區 國三S004K,0.0,2026-12-10T15:30:00+08:00,9,0.5,2.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x560100c3edc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=30417.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道3號·基隆市,國道3號 4K+110（編號 CCTV-N3-S-4.110-M-1）,基隆市七堵區 國三S004K,0.0,2026-12-10T15:30:00+08:00,9,0.5,2.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55e3069e0dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=30410.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道1號·基隆市,國道1號 1K+000,基隆市安樂區 國一S001K,0.0,2026-12-10T15:30:00+08:00,9,0.5,2.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55f4c4b72dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=10110.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道3號·基隆市,國道3號 7K+110,基隆市七堵區 國三S007K,0.0,2026-12-10T15:30:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x559ac09c7dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=30710.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道1號·基隆市,國道1號 0K+700,基隆市安樂區 國一S001K,0.3,2026-12-10T15:30:00+08:00,9,0.5,2.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x560448ab7dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=10070.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道3號·基隆市,國道3號 7K+950,基隆市七堵區 國三S007K,0.8,2026-12-10T15:30:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55dba573ddc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=30790.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道1號·新北市,國道1號 10K+550（編號 CCTV-N1-N-10.550-O-汐止南下交流道-2）,新北市汐止區 汐止,0.9,2026-12-10T15:30:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x5646abf33dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=11051.
+Error opening input files: Connection "
+2026-12-10 15:39:29,國道1號·新北市,國道1號 10K+550（編號 CCTV-N1-N-10.550-O-汐止南下交流道-1）,新北市汐止區 汐止,0.9,2026-12-10T15:30:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x5599e8d6ddc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=11050.
+Error opening input files: Connection "
