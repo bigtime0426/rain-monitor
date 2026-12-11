@@ -18789,3 +18789,13 @@ Error opening input files: Connection "
 2026-12-11 17:09:39,國道3號·苗栗縣,國道3號 146K+970,苗栗縣通霄鎮 通霄,1.4,2026-12-11T17:00:00+08:00,10,0.5,0.5,no,False,0.9,路面乾燥且無明顯反光，車輛行駛也無水花，天候狀況正常。,gemini-3.5-flash-lite,frames/20261211-1709_5.jpg,OK
 2026-12-11 17:49:04,國道1號·臺中市,國道1號 177K+550,臺中市西屯區 西屯,0.8,2026-12-11T17:40:00+08:00,9,0.5,0.5,no,False,0.7,路面乾燥且燈光無明顯強烈反光，無降雨跡象。,gemini-3.5-flash-lite,frames/20261211-1749_0.jpg,OK
 2026-12-11 17:49:04,國道1號·臺中市,國道1號 178K+400,臺中市西屯區 西屯,0.9,2026-12-11T17:40:00+08:00,9,0.5,0.5,no,False,0.9,路面乾燥且燈光無明顯反光，未見下雨跡象,gemini-3.5-flash-lite,frames/20261211-1749_1.jpg,OK
+2026-12-11 18:00:10,台北中山,汐五高架 22.7K（北向）,臺北市中山區 建國,0.9,2026-12-11T17:50:00+08:00,10,0.0,0.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x5579c440ddc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
+Error opening input files: Connection "
+2026-12-11 18:00:10,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-11T17:50:00+08:00,10,0.0,0.0,,,,,,,"ffmpeg 失敗：96540] IO error: End of file
+[in#0 @ 0x55d2f38d4dc0] Error opening input: End of file
+Error opening input file https://cctv-ss07.thb.gov.tw/T15-0K+500/snapshot.
+Error opening input files: En"
+2026-12-11 18:00:10,臺北市,國道5號 0K+185,臺北市南港區 舊莊里,0.1,2026-12-11T17:50:00+08:00,10,0.5,0.5,no,False,0.9,路面乾燥且無反光現象，未見降雨跡象,gemini-3.5-flash-lite,frames/20261211-1800_2.jpg,OK
+2026-12-11 18:00:10,臺北市,國道5號 0K+184,臺北市南港區 舊莊里,0.1,2026-12-11T17:50:00+08:00,10,0.5,0.5,no,False,0.85,路面乾燥且燈光無明顯反光，未見下雨跡象,gemini-3.5-flash-lite,frames/20261211-1800_3.jpg,OK
