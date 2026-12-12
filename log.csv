@@ -18980,3 +18980,5 @@ Error opening input files: Connection "
 [in#0 @ 0x5595ea6c1dc0] Error opening input: End of file
 Error opening input file https://cctv-ss03.thb.gov.tw:443/T9-14K+200/snapshot.
 Error opening input files: En"
+2026-12-12 15:39:25,臺北市,國道5號 0K+000,臺北市南港區 國三N016K,0.1,2026-12-12T15:30:00+08:00,9,0.5,0.5,yes,True,0.95,路面明顯濕潤反光，且鏡頭上有雨水痕跡。,gemini-3.5-flash-lite,frames/20261212-1539_0.jpg,OK
+2026-12-12 15:39:25,臺北市,國道5號 0K+010,臺北市南港區 國三N016K,0.2,2026-12-12T15:30:00+08:00,9,0.5,0.5,yes,True,0.95,路面濕亮並有反光，且背景山嵐霧氣明顯，符合降雨特徵。,gemini-3.5-flash-lite,frames/20261212-1539_1.jpg,OK
