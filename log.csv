@@ -18976,3 +18976,7 @@ Error opening input files: En"
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
 Error opening input files: Connection "
 2026-12-12 15:09:04,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-12T15:00:00+08:00,9,0.0,0.0,no,False,0.9,路面乾燥無反光且無明顯降雨跡象。,gemini-3.5-flash-lite,,OK
+2026-12-12 15:19:08,臺北市,台9線 14K+200 新店區北宜路二段國史館(S),臺北市文山區 貓空,3.4,2026-12-12T15:10:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：0] IO error: End of file
+[in#0 @ 0x5595ea6c1dc0] Error opening input: End of file
+Error opening input file https://cctv-ss03.thb.gov.tw:443/T9-14K+200/snapshot.
+Error opening input files: En"
