@@ -19609,3 +19609,7 @@ Error opening input files: Connection "
 2026-12-14 13:08:57,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-14T13:00:00+08:00,9,0.0,0.0,no,False,0.9,路面乾燥且無雨絲或水花反光，天氣陰暗但未下雨。,gemini-3.5-flash-lite,,OK
 2026-12-14 13:08:57,國道3號·南投縣,國道3號 223K+700,南投縣草屯鎮 國三N223K,0.1,2026-12-14T13:00:00+08:00,9,0.5,0.5,no,False,0.9,路面乾燥且無反光，天空晴朗，無降雨跡象。,gemini-3.5-flash-lite,frames/20261214-1308_2.jpg,OK
 2026-12-14 13:08:57,國道3號·南投縣,國道3號 224K+395,南投縣草屯鎮 國三N223K,0.7,2026-12-14T13:00:00+08:00,9,0.5,0.5,unclear,False,0.0,畫面顯示「影像載入中」，無法辨識天氣狀況。,gemini-3.5-flash-lite,frames/20261214-1308_3.jpg,OK
+2026-12-14 13:29:24,國道3號·苗栗縣,國道3號 156K+651,苗栗縣苑裡鎮 國三S156K,0.0,2026-12-14T13:20:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：#0 @ 0x55e63fc53dc0] Error opening input: Connection reset by peer
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=257.
+Error opening input files: Connection rese"
+2026-12-14 13:29:24,國道3號·苗栗縣,國道3號 156K+000,苗栗縣苑裡鎮 國三S156K,0.2,2026-12-14T13:20:00+08:00,9,0.5,0.5,unclear,False,0.0,畫面顯示影像載入中，無法判定天氣狀況。,gemini-3.5-flash-lite,frames/20261214-1329_1.jpg,OK
