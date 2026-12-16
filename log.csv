@@ -19953,3 +19953,10 @@ Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=1233
 Error opening input files: Connection "
 2026-12-17 01:49:48,臺北市,國道5號 0K+185,臺北市南港區 舊莊里,0.1,2026-12-17T01:40:00+08:00,10,0.5,0.5,yes,True,0.9,路面明顯濕潤且有強烈反光，燈光照射下可看出水氣與路面反光現象。,gemini-3.5-flash-lite,frames/20261217-0149_0.jpg,OK
 2026-12-17 01:49:48,臺北市,國道5號 0K+184,臺北市南港區 舊莊里,0.1,2026-12-17T01:40:00+08:00,10,0.5,0.5,yes,True,0.9,路面明顯反光且燈光周圍有霧氣與水氣，判斷正在下雨。,gemini-3.5-flash-lite,frames/20261217-0149_1.jpg,OK
+2026-12-17 02:09:27,台北中山,汐五高架 22.7K（北向）,臺北市中山區 建國,0.9,2026-12-17T02:00:00+08:00,9,0.0,0.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55ea43d64dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
+Error opening input files: Connection "
+2026-12-17 02:09:27,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-17T02:00:00+08:00,9,0.0,0.0,no,False,0.9,路面乾燥且無反光，燈光清晰，未見雨絲或水花。,gemini-3.5-flash-lite,,OK
+2026-12-17 02:09:27,臺北市,國道5號 0K+000,臺北市南港區 國三N016K,0.1,2026-12-17T02:00:00+08:00,9,0.5,0.5,yes,True,0.95,鏡頭上有明顯水滴且路面濕亮反光，判斷正在下雨。,gemini-3.5-flash-lite,frames/20261217-0209_2.jpg,OK
+2026-12-17 02:09:27,臺北市,國道5號 0K+010,臺北市南港區 國三N016K,0.2,2026-12-17T02:00:00+08:00,9,0.5,0.5,yes,True,0.9,路面明顯反光濕潤，且燈光周圍有水氣暈散現象。,gemini-3.5-flash-lite,frames/20261217-0209_3.jpg,OK
