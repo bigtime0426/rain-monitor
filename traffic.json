@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:59:05.936314+08:00",
+ "updated": "2026-12-17T10:09:11.368502+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,20 +11,32 @@
   }
  },
  "areas": {
-  "國道1號·臺中市": {
-   "county": "臺中市",
+  "台北中山": {
+   "county": "臺北市",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
-  "國道3號·彰化縣": {
-   "county": "彰化縣",
+  "關渡": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "臺北市": {
+   "county": "臺北市",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
   "國道1號·彰化縣": {
    "county": "彰化縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·臺中市": {
+   "county": "臺中市",
    "radius": 20,
    "warnings": [],
    "roads": []
