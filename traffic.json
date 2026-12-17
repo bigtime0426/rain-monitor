@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:48:56.424506+08:00",
+ "updated": "2026-12-17T11:59:04.051682+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -13,12 +13,6 @@
  "areas": {
   "臺北市": {
    "county": "臺北市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·彰化縣": {
-   "county": "彰化縣",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -39,6 +33,34 @@
    "county": "臺中市",
    "radius": 20,
    "warnings": [],
+   "roads": []
+  },
+  "國道1號·彰化縣": {
+   "county": "彰化縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·基隆市（無鏡頭）": {
+   "county": "基隆市",
+   "radius": 20,
+   "warnings": [
+    "大雨特報"
+   ],
+   "roads": []
+  },
+  "國道3號·臺北市（無鏡頭）": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·基隆市（無鏡頭）": {
+   "county": "基隆市",
+   "radius": 20,
+   "warnings": [
+    "大雨特報"
+   ],
    "roads": []
   }
  },
