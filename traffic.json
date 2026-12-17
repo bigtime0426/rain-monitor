@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:11:32.138809+08:00",
+ "updated": "2026-12-17T21:17:25.309258+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,22 +11,6 @@
   }
  },
  "areas": {
-  "台北中山": {
-   "county": "臺北市",
-   "radius": 20,
-   "warnings": [
-    "大雨特報"
-   ],
-   "roads": []
-  },
-  "關渡": {
-   "county": "臺北市",
-   "radius": 20,
-   "warnings": [
-    "大雨特報"
-   ],
-   "roads": []
-  },
   "臺北市": {
    "county": "臺北市",
    "radius": 20,
@@ -41,14 +25,20 @@
    "warnings": [],
    "roads": []
   },
+  "國道3號·苗栗縣": {
+   "county": "苗栗縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
   "國道1號·苗栗縣": {
    "county": "苗栗縣",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
-  "國道3號·苗栗縣": {
-   "county": "苗栗縣",
+  "國道1號·臺中市": {
+   "county": "臺中市",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -57,6 +47,28 @@
    "county": "新竹縣",
    "radius": 20,
    "warnings": [],
+   "roads": []
+  },
+  "國道3號·基隆市（無鏡頭）": {
+   "county": "基隆市",
+   "radius": 20,
+   "warnings": [
+    "大雨特報"
+   ],
+   "roads": []
+  },
+  "國道3號·新竹縣（無鏡頭）": {
+   "county": "新竹縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·基隆市（無鏡頭）": {
+   "county": "基隆市",
+   "radius": 20,
+   "warnings": [
+    "大雨特報"
+   ],
    "roads": []
   }
  },
