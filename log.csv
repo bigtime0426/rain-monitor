@@ -21497,3 +21497,5 @@ Error opening input files: Connection "
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
 Error opening input files: Connection "
 2026-12-18 15:11:14,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-18T15:00:00+08:00,11,0.0,0.0,,,,,,,Gemini HTTP 429 
+2026-12-18 15:29:03,國道1號·彰化縣,國道1號 198K+650,彰化縣彰化市 國一N198K,0.1,2026-12-18T15:20:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
+2026-12-18 15:29:03,國道1號·彰化縣,國道1號 197K+470,彰化縣彰化市 國一N198K,1.1,2026-12-18T15:20:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
