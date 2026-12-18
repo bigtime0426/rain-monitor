@@ -21537,3 +21537,5 @@ Error opening input files: Connection "
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
 Error opening input files: Connection "
 2026-12-18 20:10:04,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-18T20:00:00+08:00,10,0.0,0.0,no,False,0.95,路面無反光積水且輪胎無水花，鏡頭乾淨無水滴。,gemini-3.8-flash,,OK
+2026-12-18 20:21:23,國道1號·苗栗縣,國道1號 128K+310,苗栗縣頭屋鄉 國一N128K,0.7,2026-12-18T20:10:00+08:00,11,0.5,0.5,no,False,0.88,路面無反光水漬，鏡頭無水滴且車輛後方無水花濺起。,gemini-3.8-flash,frames/20261218-2021_0.jpg,OK
+2026-12-18 20:21:23,國道1號·苗栗縣,國道1號 127K+400,苗栗縣頭屋鄉 國一N128K,1.2,2026-12-18T20:10:00+08:00,11,0.5,0.5,unclear,False,0.0,畫面顯示影像載入中，無法判斷天氣。,gemini-3.5-flash-lite,frames/20261218-2021_1.jpg,OK
