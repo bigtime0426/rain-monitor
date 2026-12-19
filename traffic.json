@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:59:04.825751+08:00",
+ "updated": "2026-12-19T13:09:03.189661+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,26 +11,14 @@
   }
  },
  "areas": {
-  "臺北市": {
+  "台北中山": {
    "county": "臺北市",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
-  "國道1號·彰化縣": {
-   "county": "彰化縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·南投縣": {
-   "county": "南投縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·雲林縣": {
-   "county": "雲林縣",
+  "關渡": {
+   "county": "臺北市",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -41,8 +29,38 @@
    "warnings": [],
    "roads": []
   },
-  "國道3號·嘉義縣（無鏡頭）": {
-   "county": "嘉義縣",
+  "國道1號·雲林縣": {
+   "county": "雲林縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·雲林縣": {
+   "county": "雲林縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·南投縣": {
+   "county": "南投縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·彰化縣": {
+   "county": "彰化縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·臺中市": {
+   "county": "臺中市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·苗栗縣": {
+   "county": "苗栗縣",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -53,8 +71,8 @@
    "warnings": [],
    "roads": []
   },
-  "國道3號·南投縣（無鏡頭）": {
-   "county": "南投縣",
+  "國道3號·嘉義縣（無鏡頭）": {
+   "county": "嘉義縣",
    "radius": 20,
    "warnings": [],
    "roads": []
