@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:29:23.204534+08:00",
+ "updated": "2026-12-19T14:39:02.865497+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,8 +11,8 @@
   }
  },
  "areas": {
-  "台北中山": {
-   "county": "臺北市",
+  "高雄市": {
+   "county": "高雄市",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -23,20 +23,32 @@
    "warnings": [],
    "roads": []
   },
-  "國道1號·彰化縣": {
-   "county": "彰化縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·雲林縣": {
+  "國道3號·雲林縣": {
    "county": "雲林縣",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
-  "國道3號·彰化縣": {
-   "county": "彰化縣",
+  "國道1號·臺中市": {
+   "county": "臺中市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·苗栗縣": {
+   "county": "苗栗縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·臺中市": {
+   "county": "臺中市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·基隆市（無鏡頭）": {
+   "county": "基隆市",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -47,8 +59,8 @@
    "warnings": [],
    "roads": []
   },
-  "國道1號·基隆市（無鏡頭）": {
-   "county": "基隆市",
+  "國道3號·桃園市（無鏡頭）": {
+   "county": "桃園市",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -59,20 +71,14 @@
    "warnings": [],
    "roads": []
   },
-  "國道1號·嘉義縣（無鏡頭）": {
-   "county": "嘉義縣",
+  "國道1號·新竹縣（無鏡頭）": {
+   "county": "新竹縣",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
   "國道3號·嘉義縣（無鏡頭）": {
    "county": "嘉義縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·臺南市（無鏡頭）": {
-   "county": "臺南市",
    "radius": 20,
    "warnings": [],
    "roads": []
