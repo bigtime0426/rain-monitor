@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:49:12.328135+08:00",
+ "updated": "2026-12-19T12:09:20.217790+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,14 +11,50 @@
   }
  },
  "areas": {
-  "國道1號·雲林縣": {
-   "county": "雲林縣",
+  "台北中山": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "關渡": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "臺北市": {
+   "county": "臺北市",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
   "國道3號·雲林縣": {
    "county": "雲林縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·嘉義縣": {
+   "county": "嘉義縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·南投縣": {
+   "county": "南投縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道1號·彰化縣": {
+   "county": "彰化縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·嘉義縣（無鏡頭）": {
+   "county": "嘉義縣",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -30,18 +66,6 @@
    "roads": []
   },
   "國道1號·臺南市（無鏡頭）": {
-   "county": "臺南市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·嘉義縣（無鏡頭）": {
-   "county": "嘉義縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·臺南市（無鏡頭）": {
    "county": "臺南市",
    "radius": 20,
    "warnings": [],
