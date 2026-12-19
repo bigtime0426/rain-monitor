@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:40:30.992172+08:00",
+ "updated": "2026-12-19T16:49:03.107496+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,6 +11,12 @@
   }
  },
  "areas": {
+  "關渡": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
   "臺北市": {
    "county": "臺北市",
    "radius": 20,
@@ -23,38 +29,20 @@
    "warnings": [],
    "roads": []
   },
-  "國道3號·彰化縣": {
-   "county": "彰化縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
   "國道1號·臺中市": {
    "county": "臺中市",
    "radius": 20,
    "warnings": [],
    "roads": []
   },
+  "國道3號·彰化縣": {
+   "county": "彰化縣",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
   "國道3號·臺中市": {
    "county": "臺中市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·苗栗縣": {
-   "county": "苗栗縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·桃園市（無鏡頭）": {
-   "county": "桃園市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·臺北市（無鏡頭）": {
-   "county": "臺北市",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -67,12 +55,10 @@
    ],
    "roads": []
   },
-  "國道3號·新北市（無鏡頭）": {
-   "county": "新北市",
+  "國道3號·桃園市（無鏡頭）": {
+   "county": "桃園市",
    "radius": 20,
-   "warnings": [
-    "大雨特報"
-   ],
+   "warnings": [],
    "roads": []
   },
   "國道1號·基隆市（無鏡頭）": {
@@ -91,14 +77,8 @@
    ],
    "roads": []
   },
-  "國道3號·新竹縣（無鏡頭）": {
-   "county": "新竹縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·桃園市（無鏡頭）": {
-   "county": "桃園市",
+  "國道1號·臺南市（無鏡頭）": {
+   "county": "臺南市",
    "radius": 20,
    "warnings": [],
    "roads": []
