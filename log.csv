@@ -25447,3 +25447,8 @@ Error opening input files: Connection t"
 [in#0 @ 0x55af70d71dc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=425.
 Error opening input files: Connection t"
+2026-12-26 06:49:18,臺北市,台9線 14K+200 新店區北宜路二段國史館(S),臺北市文山區 貓空,3.4,2026-12-26T06:40:00+08:00,9,0.5,2.0,yes,True,0.95,路面明顯濕潤反光且畫面帶有雨絲與水氣。,gemini-3.5-flash-lite,frames/20261226-0649_0.jpg,OK
+2026-12-26 06:49:18,國道1號·彰化縣,國道1號 218K+270,彰化縣埤頭鄉 國一S218K,0.8,2026-12-26T06:40:00+08:00,9,0.5,0.5,yes,True,0.95,畫面中有明顯鏡頭水珠且路面濕亮反光,gemini-3.5-flash-lite,frames/20261226-0649_1.jpg,OK
+2026-12-26 06:49:18,國道1號·彰化縣,國道1號 218K+900,彰化縣埤頭鄉 國一S218K,1.0,2026-12-26T06:40:00+08:00,9,0.5,0.5,yes,True,0.95,鏡頭上有明顯水滴，且路面濕亮並帶有反光。,gemini-3.5-flash-lite,frames/20261226-0649_2.jpg,OK
+2026-12-26 06:49:18,國道3號·雲林縣,國道3號 267K+550,雲林縣古坑鄉 荷苞,2.2,2026-12-26T06:40:00+08:00,9,0.5,1.5,yes,True,0.95,畫面鏡頭上有明顯水滴且路面濕亮反光,gemini-3.5-flash-lite,frames/20261226-0649_3.jpg,OK
+2026-12-26 06:49:18,國道3號·雲林縣,國道3號 268K+480,雲林縣古坑鄉 荷苞,2.2,2026-12-26T06:40:00+08:00,9,0.5,1.5,yes,True,0.95,鏡頭上有明顯水滴且路面濕滑反光,gemini-3.5-flash-lite,frames/20261226-0649_4.jpg,OK
