@@ -25865,3 +25865,5 @@ Error opening input files: Connection "
 [in#0 @ 0x555c9ba7edc0] Error opening input: End of file
 Error opening input file https://cctv-ss05.thb.gov.tw:443/T28-47K+300/snapshot.
 Error opening input files: En"
+2026-12-26 15:58:59,高雄市,台29線 23K+900 台29線23K+900,高雄市甲仙區 小林,0.6,2026-12-26T15:50:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
+2026-12-26 15:58:59,高雄市,台29線 9K+200 臨11便道9K+200,高雄市甲仙區 小林,2.8,2026-12-26T15:50:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
