@@ -25867,3 +25867,9 @@ Error opening input file https://cctv-ss05.thb.gov.tw:443/T28-47K+300/snapshot.
 Error opening input files: En"
 2026-12-26 15:58:59,高雄市,台29線 23K+900 台29線23K+900,高雄市甲仙區 小林,0.6,2026-12-26T15:50:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
 2026-12-26 15:58:59,高雄市,台29線 9K+200 臨11便道9K+200,高雄市甲仙區 小林,2.8,2026-12-26T15:50:00+08:00,9,0.5,0.5,,,,,,,Gemini HTTP 429 
+2026-12-26 16:09:02,台北中山,汐五高架 22.7K（北向）,臺北市中山區 建國,0.9,2026-12-26T16:00:00+08:00,9,0.0,0.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55e021d2cdc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
+Error opening input files: Connection "
+2026-12-26 16:09:02,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-26T16:00:00+08:00,9,0.0,0.0,no,False,0.85,路面乾燥且無明顯反光，天空雖陰暗但未見雨絲或水花。,gemini-3.5-flash-lite,,OK
+2026-12-26 16:09:02,高雄市,台27線 3K+850 台27線3K+850,高雄市六龜區 新發國小,1.2,2026-12-26T16:00:00+08:00,9,0.5,1.0,yes,True,0.95,路面明顯濕潤反光，天空陰暗，符合下雨特徵。,gemini-3.5-flash-lite,frames/20261226-1609_2.jpg,OK
