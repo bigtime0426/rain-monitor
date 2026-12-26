@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:59:17.390653+08:00",
+ "updated": "2026-12-27T00:09:03.079407+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -11,8 +11,26 @@
   }
  },
  "areas": {
+  "台北中山": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "關渡": {
+   "county": "臺北市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
   "高雄市": {
    "county": "高雄市",
+   "radius": 20,
+   "warnings": [],
+   "roads": []
+  },
+  "國道3號·雲林縣": {
+   "county": "雲林縣",
    "radius": 20,
    "warnings": [],
    "roads": []
