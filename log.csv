@@ -25953,3 +25953,7 @@ Error opening input files: Connection "
 2026-12-26 18:56:59,國道3號·南投縣,國道3號 244K+990,南投縣竹山鎮 車籠埔,1.1,2026-12-26T18:50:00+08:00,7,0.5,0.5,,,,,,,"ffmpeg 失敗：#0 @ 0x55cc287d8dc0] Error opening input: Connection reset by peer
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=425.
 Error opening input files: Connection rese"
+2026-12-26 18:59:05,高雄市,台27線 3K+850 台27線3K+850,高雄市六龜區 新發國小,1.2,2026-12-26T18:50:00+08:00,9,0.5,0.5,yes,True,0.95,路面明顯濕亮且有強烈反光，顯示剛下過雨或正在下雨。,gemini-3.5-flash-lite,frames/20261226-1859_0.jpg,OK
+2026-12-26 18:59:05,高雄市,台22線 10K+000 台22線10K+000,高雄市燕巢區 國三S383K,2.7,2026-12-26T18:50:00+08:00,9,0.5,0.5,no,False,0.9,路面乾燥且無明顯反光，未見雨絲或水花痕跡。,gemini-3.5-flash-lite,frames/20261226-1859_1.jpg,OK
+2026-12-26 18:59:05,國道3號·南投縣,國道3號 243K+701,南投縣竹山鎮 車籠埔,1.0,2026-12-26T18:50:00+08:00,9,0.5,0.5,no,False,0.9,路面乾燥且燈光無明顯反光，未見降雨跡象。,gemini-3.5-flash-lite,frames/20261226-1859_2.jpg,OK
+2026-12-26 18:59:05,國道3號·南投縣,國道3號 244K+990,南投縣竹山鎮 車籠埔,1.1,2026-12-26T18:50:00+08:00,9,0.5,0.5,unclear,False,0,畫面顯示影像載入中，無法判斷天氣與路面狀況。,gemini-3.5-flash-lite,frames/20261226-1859_3.jpg,OK
