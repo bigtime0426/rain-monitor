@@ -27409,3 +27409,27 @@ Error opening input files: Connection "
 [in#0 @ 0x558d3f5e0dc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=358.
 Error opening input files: Connection t"
+2026-12-29 07:19:22,國道3號·苗栗縣,國道3號 149K+511,苗栗縣通霄鎮 國三N149K,0.5,2026-12-29T07:10:00+08:00,9,1.0,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55846d2addc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=255.
+Error opening input files: Connection t"
+2026-12-29 07:19:22,國道3號·苗栗縣,國道3號 148K+110,苗栗縣通霄鎮 國三N149K,0.9,2026-12-29T07:10:00+08:00,9,1.0,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x56324b484dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=433.
+Error opening input files: Connection t"
+2026-12-29 07:19:22,國道3號·苗栗縣,國道3號 140K+835,苗栗縣通霄鎮 國三S140K,0.0,2026-12-29T07:10:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x564d68e10dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=253.
+Error opening input files: Connection t"
+2026-12-29 07:19:22,國道1號·苗栗縣,國道1號 151K+385,苗栗縣三義鄉 國一S152K,0.1,2026-12-29T07:10:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55c37e72fdc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=653.
+Error opening input files: Connection t"
+2026-12-29 07:19:22,國道3號·苗栗縣,國道3號 139K+931,苗栗縣通霄鎮 國三S140K,0.9,2026-12-29T07:10:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55e7d09b1dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=686.
+Error opening input files: Connection t"
+2026-12-29 07:19:22,國道1號·苗栗縣,國道1號 153K+480,苗栗縣三義鄉 國一S152K,1.2,2026-12-29T07:10:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x5597bd868dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=654.
+Error opening input files: Connection t"
