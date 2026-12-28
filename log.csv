@@ -26339,3 +26339,11 @@ Error opening input files: Connection t"
 [in#0 @ 0x55d05a203dc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=564.
 Error opening input files: Connection t"
+2026-12-28 10:08:24,台北中山,汐五高架 22.7K（北向）,臺北市中山區 建國,0.9,2026-12-28T10:00:00+08:00,8,0.0,0.0,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55c4652bedc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
+Error opening input files: Connection "
+2026-12-28 10:08:24,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-28T10:00:00+08:00,8,0.0,0.0,,,,,,,"ffmpeg 失敗：52540] IO error: End of file
+[in#0 @ 0x555ca9090dc0] Error opening input: End of file
+Error opening input file https://cctv-ss07.thb.gov.tw/T15-0K+500/snapshot.
+Error opening input files: En"
