@@ -26352,3 +26352,11 @@ Error opening input files: En"
 Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
 Error opening input files: Connection "
 2026-12-28 10:09:25,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-28T10:00:00+08:00,9,0.0,0.0,no,False,0.95,路面乾燥且無反光，天色晴朗，沒有下雨跡象。,gemini-3.5-flash-lite,,OK
+2026-12-28 10:59:23,國道3號·南投縣,國道3號 238K+414,南投縣名間鄉 名間,0.6,2026-12-28T10:50:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55cf98f1ddc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=371.
+Error opening input files: Connection t"
+2026-12-28 10:59:23,國道3號·南投縣,國道3號 239K+500,南投縣名間鄉 名間,1.0,2026-12-28T10:50:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x562dec6efdc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=596.
+Error opening input files: Connection t"
