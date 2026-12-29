@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:39:24.995081+08:00",
+ "updated": "2026-12-29T15:49:05.400192+08:00",
  "stats": {
   "國道": {
    "總筆數": 464,
@@ -17,19 +17,7 @@
    "warnings": [],
    "roads": []
   },
-  "國道3號·南投縣": {
-   "county": "南投縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
   "國道1號·苗栗縣": {
-   "county": "苗栗縣",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·苗栗縣": {
    "county": "苗栗縣",
    "radius": 20,
    "warnings": [],
@@ -37,12 +25,6 @@
   },
   "國道3號·臺中市": {
    "county": "臺中市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·彰化縣": {
-   "county": "彰化縣",
    "radius": 20,
    "warnings": [],
    "roads": []
@@ -55,18 +37,6 @@
   },
   "國道3號·新北市（無鏡頭）": {
    "county": "新北市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道3號·桃園市（無鏡頭）": {
-   "county": "桃園市",
-   "radius": 20,
-   "warnings": [],
-   "roads": []
-  },
-  "國道1號·基隆市（無鏡頭）": {
-   "county": "基隆市",
    "radius": 20,
    "warnings": [],
    "roads": []
