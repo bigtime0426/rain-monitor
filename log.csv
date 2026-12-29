@@ -30930,3 +30930,5 @@ Error opening input files: Connection t"
 [in#0 @ 0x55c7d1217dc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=568.
 Error opening input files: Connection t"
+2026-12-30 06:48:59,臺北市,國道5號 0K+185,臺北市南港區 舊莊里,0.1,2026-12-30T06:40:00+08:00,9,0.5,1.0,yes,True,0.95,路面明顯濕潤且有強烈反光，車輛輪胎帶出水痕。,gemini-3.5-flash-lite,frames/20261230-0648_0.jpg,OK
+2026-12-30 06:48:59,臺北市,國道5號 0K+184,臺北市南港區 舊莊里,0.1,2026-12-30T06:40:00+08:00,9,0.5,1.0,yes,True,0.95,路面明顯濕滑且有強烈反光，遠處山景模糊顯示有降雨。,gemini-3.5-flash-lite,frames/20261230-0648_1.jpg,OK
