@@ -29898,3 +29898,23 @@ Error opening input files: Connection t"
 [in#0 @ 0x563be0f8fdc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=693.
 Error opening input files: Connection t"
+2026-12-29 19:49:15,臺北市,國道5號 0K+000,臺北市南港區 國三N016K,0.1,2026-12-29T19:40:00+08:00,9,0.5,1.5,yes,True,0.95,畫面鏡頭上有明顯水滴且路面呈現強烈反光，判定正在下雨。,gemini-3.5-flash-lite,frames/20261229-1949_0.jpg,OK
+2026-12-29 19:49:15,臺北市,國道5號 0K+185,臺北市南港區 舊莊里,0.1,2026-12-29T19:40:00+08:00,9,0.5,2.5,yes,True,0.9,路面明顯濕滑反光且有燈光倒影，判定為正在下雨。,gemini-3.5-flash-lite,frames/20261229-1949_1.jpg,OK
+2026-12-29 19:49:15,臺北市,國道5號 0K+184,臺北市南港區 舊莊里,0.1,2026-12-29T19:40:00+08:00,9,0.5,2.5,yes,True,0.8,路面明顯濕潤且有強烈燈光反光，空氣中可見水氣與霧氣。,gemini-3.5-flash-lite,frames/20261229-1949_2.jpg,OK
+2026-12-29 19:49:15,臺北市,國道5號 0K+010,臺北市南港區 國三N016K,0.2,2026-12-29T19:40:00+08:00,9,0.5,1.5,yes,True,0.95,路面明顯反光且潮濕，車燈照射下呈現水霧感，判定為雨天。,gemini-3.5-flash-lite,frames/20261229-1949_3.jpg,OK
+2026-12-29 19:49:15,國道1號·彰化縣,國道1號 198K+650,彰化縣彰化市 國一N198K,0.1,2026-12-29T19:40:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55c46b191dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=226.
+Error opening input files: Connection t"
+2026-12-29 19:49:15,國道1號·彰化縣,國道1號 197K+470,彰化縣彰化市 國一N198K,1.1,2026-12-29T19:40:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55fc5d319dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=665.
+Error opening input files: Connection t"
+2026-12-29 19:49:15,國道3號·臺中市,國道3號 178K+090,臺中市大雅區 大雅,3.8,2026-12-29T19:40:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55d6462a3dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=694.
+Error opening input files: Connection t"
+2026-12-29 19:49:15,國道3號·臺中市,國道3號 178K+894,臺中市大雅區 大雅,3.8,2026-12-29T19:40:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：d out
+[in#0 @ 0x55785e8c1dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=21.
+Error opening input files: Connection "
