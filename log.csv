@@ -29268,3 +29268,52 @@ Error opening input files: Connection t"
 [in#0 @ 0x55c70d13cdc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=1106.
 Error opening input files: Connection "
+2026-12-29 16:29:04,臺北市,國道5號 0K+000,臺北市南港區 國三N016K,0.1,2026-12-29T16:20:00+08:00,9,0.5,1.5,yes,True,0.95,路面明顯濕潤且有強烈反光，天空灰暗陰沉。,gemini-3.5-flash-lite,frames/20261229-1629_0.jpg,OK
+2026-12-29 16:29:04,臺北市,國道5號 0K+185,臺北市南港區 舊莊里,0.1,2026-12-29T16:20:00+08:00,9,0.5,1.5,yes,True,0.9,路面明顯濕潤反光，且車道上有明顯的水痕。,gemini-3.5-flash-lite,frames/20261229-1629_1.jpg,OK
+2026-12-29 16:29:04,臺北市,國道5號 0K+184,臺北市南港區 舊莊里,0.1,2026-12-29T16:20:00+08:00,9,0.5,1.5,yes,True,0.98,鏡頭上有明飛的水滴與水漍，且路面顯示濼潮反光。,gemini-3.5-flash-lite,frames/20261229-1629_2.jpg,OK
+2026-12-29 16:29:04,臺北市,國道5號 0K+010,臺北市南港區 國三N016K,0.2,2026-12-29T16:20:00+08:00,9,0.5,1.5,yes,True,0.95,路面明顯濕潤且有強烈反光，天空陰暗，判定正在下雨。,gemini-3.5-flash-lite,frames/20261229-1629_3.jpg,OK
+2026-12-29 16:29:04,臺北市,台9線 14K+200 新店區北宜路二段國史館(S),臺北市文山區 貓空,3.4,2026-12-29T16:20:00+08:00,9,0.5,4.0,yes,True,0.95,路面明顯濕潤反光，且畫面呈現灰暗潮濕的天氣狀況。,gemini-3.5-flash-lite,frames/20261229-1629_4.jpg,OK
+2026-12-29 16:29:04,國道1號·苗栗縣,國道1號 114K+640,苗栗縣頭份市 國一S114K,0.0,2026-12-29T16:20:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：d out
+[in#0 @ 0x559ba94d3dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=10.
+Error opening input files: Connection "
+2026-12-29 16:29:04,國道1號·新竹縣,國道1號 105K+695,新竹縣寶山鄉 國一S105K,0.1,2026-12-29T16:20:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：ed out
+[in#0 @ 0x5604675abdc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=7.
+Error opening input files: Connection "
+2026-12-29 16:29:04,國道3號·苗栗縣,國道3號 113K+165,苗栗縣竹南鎮 竹南,0.2,2026-12-29T16:20:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55a0010a3dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=581.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道1號·苗栗縣,國道1號 118K+630,苗栗縣造橋鄉 造橋,0.3,2026-12-29T16:20:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55adae592dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=410.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道1號·新竹縣,國道1號 106K+400,新竹縣寶山鄉 國一S105K,0.7,2026-12-29T16:20:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55be4fd7edc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=352.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道3號·苗栗縣,國道3號 129K+241,苗栗縣後龍鎮 龍溪,0.9,2026-12-29T16:20:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x563e523dadc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=683.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道3號·苗栗縣,國道3號 130K+097,苗栗縣後龍鎮 龍溪,0.9,2026-12-29T16:20:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55cb48975dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=250.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道1號·苗栗縣,國道1號 113K+425,苗栗縣頭份市 國一S114K,1.2,2026-12-29T16:20:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55ad26904dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=567.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道1號·苗栗縣,國道1號 117K+680,苗栗縣造橋鄉 造橋,1.2,2026-12-29T16:20:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55b130ea0dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=180.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道1號·新竹縣,國道1號 101K+205,新竹縣寶山鄉 寶山農場,1.4,2026-12-29T16:20:00+08:00,9,0.5,1.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x5594f0757dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=564.
+Error opening input files: Connection t"
+2026-12-29 16:29:04,國道3號·苗栗縣,國道3號 114K+580,苗栗縣竹南鎮 竹南,1.6,2026-12-29T16:20:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55986b235dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=245.
+Error opening input files: Connection t"
