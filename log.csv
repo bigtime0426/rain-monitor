@@ -27822,3 +27822,57 @@ Error opening input files: Connection t"
 [in#0 @ 0x56285fe8fdc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=588.
 Error opening input files: Connection t"
+2026-12-29 09:09:07,台北中山,汐五高架 22.7K（北向）,臺北市中山區 建國,0.9,2026-12-29T09:00:00+08:00,9,0.0,0.5,,,,,,,"ffmpeg 失敗：ut
+[in#0 @ 0x55bf5d6a9dc0] Error opening input: Connection timed out
+Error opening input file https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=12270.
+Error opening input files: Connection "
+2026-12-29 09:09:07,關渡,台15線 關渡橋近淡水端（0K+500）,臺北市北投區 關渡,1.2,2026-12-29T09:00:00+08:00,9,0.0,1.0,yes,True,0.95,路面明顯濕潤反光，且能見度較差，符合下雨天候特徵。,gemini-3.5-flash-lite,frames/20261229-0909_1.jpg,OK
+2026-12-29 09:09:07,臺北市,台9線 14K+200 新店區北宜路二段國史館(S),臺北市文山區 貓空,3.4,2026-12-29T09:00:00+08:00,9,0.5,0.5,yes,True,0.95,路面明顯濕潤反光且天空陰暗，顯示正在下雨。,gemini-3.5-flash-lite,frames/20261229-0909_2.jpg,OK
+2026-12-29 09:09:07,國道3號·臺中市,國道3號 187K+112,臺中市龍井區 龍井,1.8,2026-12-29T09:00:00+08:00,9,2.0,2.0,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x563915909dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=695.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道3號·臺中市,國道3號 187K+822,臺中市龍井區 龍井,1.9,2026-12-29T09:00:00+08:00,9,2.0,2.0,,,,,,,"ffmpeg 失敗：d out
+[in#0 @ 0x55a046fa7dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=22.
+Error opening input files: Connection "
+2026-12-29 09:09:07,國道1號·臺中市,國道1號 169K+270,臺中市神岡區 國一S169K,0.0,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x5638d968ddc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=206.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道1號·臺中市,國道1號 174K+400,臺中市西屯區 國一N174K,0.0,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x5587e4fecdc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=210.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道1號·臺中市,國道1號 188K+700,臺中市大肚區 國一S188K,0.0,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55d60aebfdc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=220.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道3號·臺中市,國道3號 183K+072,臺中市龍井區 國三N183K,0.0,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x5559f00b6dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=264.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道3號·彰化縣,國道3號 191K+732,彰化縣和美鎮 國三N191K,0.1,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55cda3021dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=265.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道1號·臺中市,國道1號 174K+180,臺中市西屯區 國一N174K,0.2,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x564d4bd0ddc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=481.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道3號·臺中市,國道3號 182K+830,臺中市龍井區 國三N183K,0.2,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55f211d15dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=1695.
+Error opening input files: Connection "
+2026-12-29 09:09:07,國道1號·臺中市,國道1號 189K+000,臺中市大肚區 國一S188K,0.5,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x5633e8749dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=221.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道1號·臺中市,國道1號 169K+990,臺中市神岡區 國一S169K,0.7,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55c732680dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=657.
+Error opening input files: Connection t"
+2026-12-29 09:09:07,國道3號·彰化縣,國道3號 192K+477,彰化縣和美鎮 國三N191K,0.9,2026-12-29T09:00:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x5612f3c31dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=697.
+Error opening input files: Connection t"
