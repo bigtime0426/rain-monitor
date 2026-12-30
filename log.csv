@@ -31015,3 +31015,11 @@ Error opening input files: Connection "
 2026-12-30 15:28:59,關渡,台2線 0K+100,臺北市北投區 關渡,1.1,2026-12-30T15:20:00+08:00,9,0.5,0.5,yes,True,0.95,路面明顯濕亮且有強烈反光，鏡頭上有水滴痕跡，顯示目前正在下雨。,gemini-3.5-flash-lite,frames/20261230-1528_2.jpg,OK
 2026-12-30 15:28:59,臺北市,台15線 0K+100 台2線0K+100,臺北市北投區 關渡,1.1,2026-12-30T15:20:00+08:00,9,0.5,0.5,yes,True,0.95,路面明顯濕滑且有明顯反光與水花，天色昏暗陰沉,gemini-3.5-flash-lite,frames/20261230-1528_3.jpg,OK
 2026-12-30 15:28:59,臺北市,台15線 0K+500 關渡橋近淡水端,臺北市北投區 關渡,1.2,2026-12-30T15:20:00+08:00,9,0.5,0.5,yes,True,0.95,路面明顯濕潤反光，且車輛燈光在地面上有明顯倒影，符合雨天特徵。,gemini-3.5-flash-lite,frames/20261230-1528_4.jpg,OK
+2026-12-30 15:39:06,國道1號·臺中市,國道1號 169K+270,臺中市神岡區 國一S169K,0.0,2026-12-30T15:30:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55a7691fbdc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=206.
+Error opening input files: Connection t"
+2026-12-30 15:39:06,國道1號·臺中市,國道1號 169K+990,臺中市神岡區 國一S169K,0.7,2026-12-30T15:30:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x561e7a041dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=657.
+Error opening input files: Connection t"
