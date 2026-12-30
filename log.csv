@@ -31037,3 +31037,11 @@ Error opening input files: Connection t"
 [in#0 @ 0x5623f5f52dc0] Error opening input: Connection timed out
 Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=341.
 Error opening input files: Connection t"
+2026-12-30 17:59:08,國道3號·雲林縣,國道3號 267K+550,雲林縣古坑鄉 荷苞,2.2,2026-12-30T17:50:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x55eb795e7dc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=428.
+Error opening input files: Connection t"
+2026-12-30 17:59:08,國道3號·雲林縣,國道3號 268K+480,雲林縣古坑鄉 荷苞,2.2,2026-12-30T17:50:00+08:00,9,0.5,0.5,,,,,,,"ffmpeg 失敗：out
+[in#0 @ 0x557829e8bdc0] Error opening input: Connection timed out
+Error opening input file https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=429.
+Error opening input files: Connection t"
