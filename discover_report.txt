@@ -2,7 +2,7 @@
 符合範圍：2185 支
 抓得到畫面：25 支
 抓得到（依道路）：{"106乙": 1, "國道5號": 24}
-失敗原因：{"cctvn.freeway.gov.tw ConnectTimeout": 551, "cctvn5.freeway.gov.tw HTTP 404": 1, "cctvc.freeway.gov.tw ConnectTimeout": 416, "cctvs.freeway.gov.tw ConnectTimeout": 257}
+失敗原因：{"cctvn.freeway.gov.tw ConnectTimeout": 551, "cctvn5.freeway.gov.tw HTTP 404": 1, "cctvc.freeway.gov.tw ConnectTimeout": 416, "cctvs.freeway.gov.tw ConnectTimeout": 332}
 範圍內可用鏡頭（依縣市）：{"臺北市": 9}
 連不上主機的變體測試：
 cctvn.freeway.gov.tw | https長等待=(False, 'ConnectTimeout') | http=(False, 'ConnectTimeout')
